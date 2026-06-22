@@ -38,20 +38,8 @@ Default credentials are included because they were provided as part of the assig
 
 ## Run
 
-Default execution:
-
 ```powershell
 python -m waiverpro_compliance_agent.cli
-```
-
-Full execution with explicit inputs:
-
-```powershell
-python -m waiverpro_compliance_agent.cli `
-  --site-url "https://white-cliff-0bca3ed00.1.azurestaticapps.net/" `
-  --email "admin@gmail.com" `
-  --password "password" `
-  --guidelines-pdf "C:\Users\PATTAN AZFAR\Downloads\WaiverPro-User-Guidelines.pdf"
 ```
 
 Useful modes:
@@ -61,7 +49,7 @@ python -m waiverpro_compliance_agent.cli --extract-only
 
 python -m waiverpro_compliance_agent.cli --compare-only
 
-python -m waiverpro_compliance_agent.guide_parser "C:\Users\PATTAN AZFAR\Downloads\WaiverPro-User-Guidelines.pdf"
+python -m waiverpro_compliance_agent.guide_parser <path-to-guidelines-pdf>
 ```
 
 ## Outputs
