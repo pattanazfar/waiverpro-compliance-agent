@@ -1,0 +1,16 @@
+[project]
+name = "waiverpro-compliance-agent"
+version = "1.0.0"
+description = "Python documentation compliance agent for WaiverPro."
+requires-python = ">=3.10"
+dependencies = [
+  "playwright>=1.44.0",
+  "pdfplumber>=0.11.0",
+  "pypdf>=4.0.0"
+]
+
+[project.scripts]
+waiverpro-compliance = "waiverpro_compliance_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["waiverpro_compliance_agent*"]
